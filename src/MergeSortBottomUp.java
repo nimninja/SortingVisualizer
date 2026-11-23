@@ -33,7 +33,7 @@
  *   3. Does merge sort care whether the data starts sorted, reversed or random?
  *   4. Is your merge sort stable? (Hint: when two items are EQUAL, which one goes first?)
  */
-public class MergeSort implements SortAlgorithm {
+public class MergeSortBottomUp implements SortAlgorithm {
 
     @Override
     public String getName() {
